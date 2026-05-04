@@ -1,0 +1,102 @@
+smart-banking/
+├── docker-compose.yml
+├── README.md===============================================================
+│
+├── backend/
+│   ├── user-service/
+│   │   ├── pom.xml
+│   │   └── src/main/
+│   │       ├── resources/application.yml
+│   │       └── java/com/banking/
+│   │           ├── UserServiceApplication.java
+│   │           ├── config/
+│   │           │   ├── SecurityConfig.java
+│   │           │   └── JwtConfig.java==================================
+│   │           ├── controller/UserController.java
+│   │           ├── service/UserService.java
+│   │           ├── repository/UserRepository.java
+│   │           ├── model/User.java
+│   │           ├── dto/
+│   │           │   ├── RegisterRequest.java
+│   │           │   ├── LoginRequest.java
+│   │           │   └── AuthResponse.java
+│   │           ├── security/
+│   │           │   ├── JwtUtil.java
+│   │           │   └── JwtFilter.java
+│   │           └── exception/GlobalExceptionHandler.java
+│   │
+│   ├── account-service/
+│   │   ├── pom.xml
+│   │   └── src/main/
+│   │       ├── resources/application.yml
+│   │       └── java/com/banking/
+│   │           ├── AccountServiceApplication.java
+│   │           ├── config/SecurityConfig.java
+│   │           ├── controller/AccountController.java
+│   │           ├── service/AccountService.java
+│   │           ├── repository/AccountRepository.java
+│   │           ├── model/Account.java
+│   │           ├── dto/
+│   │           │   ├── CreateAccountRequest.java
+│   │           │   └── MoneyRequest.java
+│   │           └── exception/GlobalExceptionHandler.java===================
+│   │
+│   └── transaction-service/
+│       ├── pom.xml
+│       └── src/main/
+│           ├── resources/application.yml
+│           └── java/com/banking/
+│               ├── TransactionServiceApplication.java======================
+│               ├── config/SecurityConfig.java
+│               ├── controller/TransactionController.java
+│               ├── service/TransactionService.java
+│               ├── repository/TransactionRepository.java
+│               ├── model/Transaction.java
+│               ├── dto/TransferRequest.java
+│               └── exception/GlobalExceptionHandler.java====================
+│
+└── frontend/
+    ├── package.json
+    ├── public/index.html
+    └── src/
+        ├── index.js
+        ├── index.css
+        ├── App.js
+        ├── services/api.js
+        ├── utils/helpers.js
+        ├── store/
+        │   ├── index.js
+        │   └── slices/
+        │       ├── authSlice.js
+        │       ├── accountSlice.js
+        │       ├── transactionSlice.js
+        │       └── notificationSlice.js
+        ├── components/
+        │   ├── layout/
+        │   │   ├── Layout.js
+        │   │   └── Layout.module.css
+        │   ├── ui/
+        │   │   ├── Button.js
+        │   │   ├── Input.js
+        │   │   ├── Modal.js
+        │   │   ├── Badge.js
+        │   │   ├── Spinner.js
+        │   │   └── NotificationToast.js
+        │   ├── dashboard/
+        │   │   ├── StatCard.js
+        │   │   ├── BalanceChart.js
+        │   │   └── RecentTransactions.js
+        │   ├── accounts/
+        │   │   ├── AccountCard.js
+        │   │   └── CreateAccountModal.js
+        │   └── transactions/
+        │       ├── TransactionRow.js
+        │       └── TransactionFilters.js
+        └── pages/
+            ├── LoginPage.js
+            ├── RegisterPage.js
+            ├── DashboardPage.js
+            ├── AccountsPage.js
+            ├── TransactionsPage.js
+            ├── TransferPage.js
+            └── ProfilePage.js

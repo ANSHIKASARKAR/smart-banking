@@ -1,0 +1,7 @@
+{
+  "sourceAccountId": 1,
+  "destinationAccountId": 2,
+  "amount": 500,
+  "description": "Test transfer 2",
+  "idempotencyKey": "unique-key-124"
+}
